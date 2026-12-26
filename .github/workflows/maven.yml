@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    timeout-minutes: ${{ fromJSON(vars.GHA_DEFAULT_TIMEOUT) }}
+    timeout-minutes: ${{ fromJSON(vars.GHA_DEFAULT_TIMEOUT || '360') }}
 
     runs-on: ubuntu-latest
 
